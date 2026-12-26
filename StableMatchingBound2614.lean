@@ -4,3 +4,4 @@ import StableMatchingBound2614.Potential
 import StableMatchingBound2614.Reduction
 import StableMatchingBound2614.Separate
 import StableMatchingBound2614.UpperBound
+import StableMatchingBound2614.ReverseCredit
