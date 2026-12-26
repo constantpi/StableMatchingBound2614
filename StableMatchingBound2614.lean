@@ -6,3 +6,4 @@ import StableMatchingBound2614.Separate
 import StableMatchingBound2614.UpperBound
 import StableMatchingBound2614.ReverseCredit
 import StableMatchingBound2614.Criterion
+import StableMatchingBound2614.Certificate.Valid
