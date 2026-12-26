@@ -1,0 +1,23 @@
+name: Lean Action CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+
+      - name: Check import coverage
+        run: bash ./check-imports.sh
+
+      - name: Check axioms and unfinished proofs
+        run: bash ./check-axioms.sh
+
+      - name: Check main theorem and numerical certificates
+        run: bash ./check-main-theorem.sh
