@@ -63,3 +63,7 @@ bash ./check-main-theorem.sh
 
 The GitHub Actions workflow builds the library and runs the same checks.
 [CI workflow](.github/workflows/lean_action_ci.yml)
+
+## License
+
+This project is licensed under the Apache License 2.0. See [LICENSE](LICENSE).
